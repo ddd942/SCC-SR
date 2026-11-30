@@ -11,7 +11,7 @@
 
 ## Installation
 
-    git clone https://github.com/Typejunjie/code2.git
+    https://github.com/ddd942/SCC-SR.git
 
 ## Key Parameters
 
@@ -37,3 +37,4 @@
 ## Testing on existing models
 
     python load_model --dataset=Tmall
+
